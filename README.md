@@ -190,7 +190,7 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/ReplicaOfAffection">ReplicaOfAffection</a> is Pony Town's <a href="https://www.youtube.com/watch?v=cpq59FkY2aQ">Intruso by Enjambre</a> and <a href="https://www.youtube.com/watch?v=FTIvFD7TCVg">Everything is romantic by Charlie xcx</a><i>!</i>!
 <br>
-<a href="https://github.com/ringodemon">ringodemon</a> is Pony Town's <a href="https://www.youtube.com/watch?v=fw5J8zGLCm4">Silver by J</a> and <a href="https://www.youtube.com/watch?v=jBDcsWY-Z4M">Mister Machoman by Lords Of Acid</a><i>!</i>! <b><i>(EXPLICIT WARNING ON MISTER MACHOMAN)</i></b>
+<a href="https://github.com/ringodemon">ringodemon</a> is Pony Town's <a href="https://www.youtube.com/watch?v=fw5J8zGLCm4">Silver by J</a> and <a href="https://www.youtube.com/watch?v=jBDcsWY-Z4M">Mister Machoman by Lords Of Acid</a><i>!</i>! <b><i>(EXPLICIT COVER WARNING ON MISTER MACHOMAN)</i></b>
 <br>
 <a href="https://github.com/rocket-baby-dolls">rocket-baby-dolls</a> is Pony Town's <a href="https://www.youtube.com/watch?v=Rov7-J52yPU">Spiral Static by Muse</a> and <a href="https://www.youtube.com/watch?v=7UHuLTiTcng">Eternally Missed by Muse</a><i>!</i>!
 <br>
