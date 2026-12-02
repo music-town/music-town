@@ -258,7 +258,7 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/yellowdeltarune">yellowdeltarune</a> is Pony Town's <a href="https://www.youtube.com/watch?v=kXp2H7GbYis">Stop, Criminell! by Toby Fox</a><i>!</i>!
 <br>
-<a href="https://github.com/yvoisen">yvoisen</a> is Pony Town's <a href="https://www.youtube.com/watch?v=Z1BM7TUJ-MM">ladygaga by anzyeity</a> and <a href="https://www.youtube.com/watch?v=7f0K30fDgS0">Cracker Island feat. Thundercat by Gorillaz</a><i>!</i>!
+<a href="https://github.com/yvoisen">yvoisen</a> is Pony Town's <a href="https://www.youtube.com/watch?v=Z1BM7TUJ-MM">ladygaga by anzyeity</a> and <a href="https://www.youtube.com/watch?v=h7iIlA5GOLY">Cauldron of Thorns by Twin Tribes</a><i>!</i>!
 <br>
 <a href="https://github.com/zenith-tower">zenith-tower</a> is Pony Town's <a href="https://www.youtube.com/watch?v=cTiM1MJ1o7c">World Wide Noise (Pizza Tower OST) by ClascyJitto</a><i>!</i>!
 <br>
