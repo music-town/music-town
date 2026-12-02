@@ -98,6 +98,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/ddoomclock">ddoomclock</a> is Pony Town's <a href="https://www.youtube.com/watch?v=bb-EjUlzWME">Machine Girl feat. デフォ子 by Weevildoing</a><i>!</i>!
 <br>
+<a href="https://github.com/doomspiredefense">doomspiredefense</a> is Pony Town's <a href="https://www.youtube.com/watch?v=kcbHZUk6Uc0">Finishing The Work by BlushCrunch Studios</a><i>!</i>!
+<br>
 <a href="https://github.com/DOR-fic">DOR-fic</a> is Pony Town's <a href="https://www.youtube.com/watch?v=ipS6nUzpuMI">Infinite by Taylor Smyth and Andy Bane</a> and <a href="https://www.youtube.com/watch?v=s6iowcH--Q0">Hero by Miss Papaya</a><i>!</i>!
 <br>
 <a href="https://github.com/DRmRETRO">DRmRETRO</a> is Pony Town's <a href="https://www.youtube.com/watch?v=E4tIHBx7bqc">Blessing feat. VOCALOIDS by halyosy</a> and <a href="https://www.youtube.com/watch?v=M7VSEZOQIlg">weathergirl feat. Eleanor Forte by FLAVOR FOLEY</a><i>!</i>!
