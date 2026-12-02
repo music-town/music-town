@@ -110,6 +110,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/fukounagirl">fukounagirl</a> is Pony Town's <a href="https://www.youtube.com/watch?v=BW5G7v5PqPc">Writing on the Wall by Will Stetson</a> and <a href="https://www.youtube.com/watch?v=B20w52a_hmo">FUKOUNA GIRL by STOMACH BOOK</a><i>!</i>!
 <br>
+<a href="https://github.com/G0reology">G0reology</a> is Pony Town's <a href="https://www.youtube.com/watch?v=npOIyCWDrjE">RICHMAN by 30H!3</a> and <a href="https://www.youtube.com/watch?v=XBYhQnjyrWo">Sweet Sacrifice by Evanescence</a><i>!</i>!
+<br>
 <a href="https://github.com/Gamblersi">Gamblersi</a> is Pony Town's <a href="https://www.youtube.com/watch?v=Lzj81rjuPcQ">Casino Royale by Derivakat</a> and <a href="https://www.youtube.com/watch?v=sCNbFjZsAWc">Roll or Die by Rockit Music</a><i>!</i>!
 <br>
 <a href="https://github.com/Heart0fGold">Heart0fGold</a> is Pony Town's <a href="https://www.youtube.com/watch?v=TZCfydWF48c">The Four Seasons: Winter by Antonio Vivaldi</a> and <a href="https://www.youtube.com/watch?v=v7GMG1aLyPw">Sonne by Rammstein</a><i>!</i>!
