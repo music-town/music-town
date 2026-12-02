@@ -335,4 +335,6 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/thirdlifescar">thirdlifescar</a> -> hi i wanna nominate thirdlifescar for <a href="https://www.youtube.com/watch?v=zMKUpMd04QI">Tongues & Teeth by The Crane Wives</a>!!!!! ^_^ - <a href="https://github.com/informationbroker">informationbroker</a>
 <br>
+<a href="https://github.com/kursein">kursein</a> -> i want to put my friend kursein for the song <a href="https://www.youtube.com/watch?v=S7Z4UD2b5UU">Beauty School Dropout (From "Grease") by Frankie Avalon</a> - <b>ANONYMOUS</b> <i>(SONG IS ALREADY TAKEN IN THE SOLO SONGS)</i>
+<br>
 <img src="https://64.media.tumblr.com/803bd64ba3d0890234117cc649afa380/2f3bd6cd9d8d1e57-86/s2048x3072/dce51fa9c00762929641f940ea3774915b38698b.gifv"></img>
