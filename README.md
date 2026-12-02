@@ -27,6 +27,9 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 </div>
 <img src="https://64.media.tumblr.com/aebf868441203ea08a905350f53f742a/2f3bd6cd9d8d1e57-8a/s2048x3072/d1716b88a057d710fce2065d382966a7d4ed45c8.gifv"></img>
 <h3>$${\color{#6A42BF}Solo\ songs!}$$</h3>
+<br>
+<a href="https://github.com/0SEVN7">0SEVN7</a> is Pony Town's <a href="https://www.youtube.com/watch?v=mBsrzGQdb5g">Deep Within Mashup by JANE HANDCOCK</a><i>!</i>!
+<br>
 <a href="https://github.com/2099s">2099s</a> is Pony Town's <a href="https://www.youtube.com/watch?v=i4ZuseKFBF0">Is There Someone Else? by The Weeknd</a> and <a href="https://www.youtube.com/watch?v=S2ujotDMluo">A Man Without Love by Engelbert Humperdinck</a><i>!</i>!
 <br>
 <a href="https://github.com/5P-25">5P-25</a> is Pony Town's <a href="https://www.youtube.com/watch?v=fXgSpTIfqKs">Random Gods (Theme III) by James Primate</a><i>!</i>!
