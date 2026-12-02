@@ -275,7 +275,9 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/Doxdxo">Doxdxo</a> and <a href="https://github.com/mayonnaiseu">mayonnaiseu</a> are Pony Town's <a href="https://www.youtube.com/watch?v=y_JreyZc3pk">Not Another Song About Love by Hollywood Ending</a> duo<i>!</i>!
 <br>
-<a href="https://github.com/lcorp-wingfounder">lcorp-wingfounder</a> and <a href="https://github.com/maydeathreuiniteus">maydeathreuiniteus</a> are Pony Town's <a href="https://www.youtube.com/watch?v=A5Mksc5eZ7o">Caraphernelia by Pierce The Veil</a><i>!</i>!
+<a href="https://github.com/lcorp-wingfounder">lcorp-wingfounder</a> and <a href="https://github.com/maydeathreuiniteus">maydeathreuiniteus</a> are Pony Town's <a href="https://www.youtube.com/watch?v=A5Mksc5eZ7o">Caraphernelia by Pierce The Veil</a> duo<i>!</i>!
+<br>
+<a href="https://github.com/Heart0fGold">Heart0fGold</a> and <a href="https://github.com/Ham-milton">Ham-milton</a> are Pony Town's <a href="https://www.youtube.com/watch?v=JDL6R2KS3xg">Guns and Ships by Lin-Manuel Miranda</a> duo<i>!</i>!
 <img src="https://64.media.tumblr.com/f2167efcf0efd4f326e32411fef3f9d2/2f3bd6cd9d8d1e57-a5/s2048x3072/27714dfb479b5655e07559ab925534a94470f1cd.gifv"></img>
 <h3>$${\color{#FFBFF8}Complimenting\ songs!}$$</h3>
 <a href="https://github.com/star-employee">star-employee</a> -> This <a href="https://www.youtube.com/watch?v=4BIQvdIppyk">song</a> reminds me a lot of you (Patila - Missed the Stranger) - <a href="https://github.com/viimsey">viimsey</a>
