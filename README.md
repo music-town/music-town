@@ -235,6 +235,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/supernova-remnants">supernova-remnants</a> is Pony Town's <a href="https://www.youtube.com/watch?v=GRHpFHKhlRo">always in one place by mindvacy</a><i>!</i>! 
 <br>
+<a href="https://github.com/Supreme-Angel">Supreme-Angel</a> is Pony Town's <a href="https://www.youtube.com/watch?v=v3KIlTfYIb4">Loose Cannon by puzzle</a> and <a href="https://www.youtube.com/watch?v=GYjClBXyphY">Heartache by Hot Freaks</a><i>!</i>!
+<br>
 <a href="https://github.com/suqiparkrr">suqiparkrr</a> is Pony Town's <a href="https://www.youtube.com/watch?v=crAM73WG31w">Run Rabbit by Mollie Elizabeth</a> and <a href="https://www.youtube.com/watch?v=DXViXPswSJA">Fragile Heart feat. Tsuina Chan by bunnycat</a><i>!</i>!
 <br>
 <a href="https://github.com/sv1nzxu">sv1nzxu</a> is Pony Town's <a href="https://www.youtube.com/watch?v=Bl0Gtp5FMd4">You'll Be In My Heart by NIKI</a> and <a href="https://www.youtube.com/watch?v=RaKXCrogzfk">Futile Devices by Sufjan Stevens</a><i>!</i>!
