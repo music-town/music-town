@@ -242,6 +242,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/VOXMANIA">VOXMANIA</a> is Pony Town's <a href="https://www.youtube.com/watch?v=iM7IsuLff1M">Father-Daughter Dance by JJ Heller</a><i>!</i>!
 <br>
+<a href="https://github.com/witheringpetals">witheringpetals</a> is Pony Town's <a href=""></a> and <a href="https://www.youtube.com/watch?v=JIeE-Zh_XrA">The Masochism Tango by Tom Lehrer</a> and <a href="https://www.youtube.com/watch?v=lmduHPS7VUE">C U Next Tuesday by Kesha</a><i>!</i>!
+<br>
 <a href="https://github.com/XANDREOHZANZAN">XANDREOHZANZAN</a> is Pony Town's <a href="https://www.youtube.com/watch?v=Y0EcKR05Ac4">マジカルドクター by MARETU</a><i>!</i>! <b><i>(EPILEPSY WARNING FOR THE VIDEO!)</i></b>
 <br>
 <a href="https://github.com/yellowdeltarune">yellowdeltarune</a> is Pony Town's <a href="https://www.youtube.com/watch?v=kXp2H7GbYis">Stop, Criminell! by Toby Fox</a><i>!</i>!
