@@ -203,6 +203,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/ryomxnsukuna">ryomxnsukuna</a> is Pony Town's <a href="https://www.youtube.com/watch?v=Esu__LAsA68">The Court Jester feat. Fukase by Thquib</a> and <a href="https://www.youtube.com/watch?v=WS0ZqIWSy84">Take A Slice by Glass Animals</a><i>!</i>!
 <br>
+<a href="https://github.com/S9okeishere">S9okeishere</a> is Pony Town's <a href="https://www.youtube.com/watch?v=H4RHSxYam3E">Party Like A Millionaire by MILLIONAIRES</a> and <a href="https://www.youtube.com/watch?v=JCMLMMgDUDA">An Unhealthy Obsession by The Blake Robinson Synthetic Orchestra</a><i>!</i>!
+<br>
 <a href="https://github.com/scagalicous">scagalicous</a> is Pony Town's <a href="https://www.youtube.com/watch?v=JOJ0Qk85cJA">Cicadas by Machine Girl</a><i>!</i>!
 <br>
 <a href="https://github.com/Sea-shantyyy">Sea-shantyyy</a> is Pony Town's <a href="https://www.youtube.com/watch?v=sO5APfKnR50">Girl Anachronism by The Dresden Dolls</a><i>!</i>!
