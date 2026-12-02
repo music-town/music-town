@@ -34,6 +34,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/5P-25">5P-25</a> is Pony Town's <a href="https://www.youtube.com/watch?v=fXgSpTIfqKs">Random Gods (Theme III) by James Primate</a><i>!</i>!
 <br>
+<a href="https://github.com/68state">68state</a> is Pony Town's <a href="https://www.youtube.com/watch?v=H4dfwJ_IuSw">The Empty Dream Machine by Gorillaz ft. Black Thought, Johnny Marr and Anoushka Shankar</a> and <a href="https://www.youtube.com/watch?v=4JkIs37a2JE">Virtual Insanity by Jamiroquai</a><i>!</i>!
+<br>
 <a href="https://github.com/ABYSSALCHOIR">ABYSSALCHOIR</a> is Pony Town's <a href="https://www.youtube.com/watch?v=9d_4Dltgrsg">Hate Yourself by TV Girl</a><i>!</i>!
 <br>
 <a href="https://github.com/ACE0FHEART5">ACE0FHEART5</a> is Pony Town's <a href="https://www.youtube.com/watch?v=jbZT-bwZD3c">streetcat ft. Nekomura Iroha by FLAVOR FOLEY</a> and <a href="https://www.youtube.com/watch?v=7qFfFVSerQo">High and Dry by Radiohead</a><i>!</i>!
