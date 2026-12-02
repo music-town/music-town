@@ -196,7 +196,7 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/sharpestvictory">sharpestvictory</a> is Pony Town's <a href="https://www.youtube.com/watch?v=HzYrZoALCCA">I Can't Handle Change by Roar</a> and <a href="https://www.youtube.com/watch?v=8UFIYGkROII">Crank That (Soulja Boy) by Soulja Boy</a><i>!</i>!
 <br>
-<a href="https://github.com/shawnfrostee12">shawnfrostee12</a> is Pony Town's <a href="https://www.youtube.com/watch?v=BoIYjXwlmQ4">Across the Sea by hadashi</a><i>!</i>!
+<a href="https://github.com/shawnfrostee12">shawnfrostee12</a> is Pony Town's <a href="https://www.youtube.com/watch?v=s0krxH0dWhU">Astral Observatory from The Legend Of Zelda by Koji Kondo</a><i>!</i>!
 <br>
 <a href="https://github.com/shurilong">shurilong</a> is Pony Town's <a href="https://www.youtube.com/watch?v=valVixMpzQY">One Way Or Another by Blondie</a> and <a href="https://www.youtube.com/watch?v=rWxUtq4gIak">God-ish by Will Stetson</a><i>!</i>!
 <br>
