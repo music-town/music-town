@@ -253,6 +253,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/TheLongLongHoliday">TheLongLongHoliday</a> is Pony Town's <a href="https://www.youtube.com/watch?v=RHhgHmy0m9k">Willard! by Will Wood and the Tapeworms</a><i>!</i>!
 <br>
+<a href="https://github.com/theresonatingpulse">theresonatingpulse</a> is Pony Town's <a href="https://www.youtube.com/watch?v=QOm74ItQxYI">Dueling Winds (PHIGHTING! OST) by Key After Key</a><i>!</i>!
+<br>
 <a href="https://github.com/THESTEREOSEXUALS">THESTEREOSEXUALS</a> is Pony Town's <a href="https://www.youtube.com/watch?v=Qt5DzjzyEJo">Cotard's Solution (Anatta, Dukkha, Anicca) by Will Wood and the Tapeworms</a><i>!</i>!
 <br>
 <a href="https://github.com/theemotionalside">theemotionalside</a> is Pony Town's <a href="https://www.youtube.com/watch?v=o-mrtmYisHE">The Heart Acoustic by Chonny Jash</a> and <a href="https://www.youtube.com/watch?v=qjk_OoWnPtk">Light by Chonny Jash</a><i>!</i>!
