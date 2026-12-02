@@ -119,6 +119,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/incubaby">incubaby</a> is Pony Town's <a href="https://www.youtube.com/watch?v=UXzLst26yeE">Stalement by limpbizkit</a> and <a href="https://www.youtube.com/watch?v=ZDWXxAlfViQ">The Channel by limpbizkit</a><i>!</i>!
 <br>
+<a href="https://github.com/informationbroker">informationbroker</a> is Pony Town's <a href="https://www.youtube.com/watch?v=ztjkO5A-bss">Me & the Minibar by The Dresden Dolls</a><i>!</i>!
+<br>
 <a href="https://github.com/itrap-2245">itrap-2245</a> is Pony Town's <a href="https://www.youtube.com/watch?v=s-SVou8FtVw">Getting Over You by Hot Freaks</a><i>!</i>!
 <br>
 <a href="https://github.com/Jeverus">Jeverus</a> is Pony Town's <a href="https://www.youtube.com/watch?v=2UznYJYpQGo">Survival For The Fittest (Slasher VS Guest 1337 LMS) by The FORSAKEN OST Team</a> and <a href="https://www.youtube.com/watch?v=x492r4IUSbA">FOR OLD TIMES SAKE (Crazyblox VS Guide LMS) by The FORSAKEN OST Team</a><i>!</i>!
