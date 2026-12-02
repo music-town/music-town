@@ -129,6 +129,8 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <br>
 <a href="https://github.com/kittydummy">kittydummy</a> is Pony Town's <a href="https://www.youtube.com/watch?v=HnEhgFcm8bs">Burnt Rice (feat. Yung GEMMY) by Shawn Wasabi</a><i>!</i>!
 <br>
+<a href="https://github.com/L4MMERGEIER">L4MMERGEIER</a> is Pony Town's <a href="https://www.youtube.com/watch?v=C-da7_6sx_c">Megalomaniac by KMFDM</a><i>!</i>!
+<br>
 <a href="https://github.com/l0veis4ika">l0veis4ika</a> is Pony Town's <a href="https://www.youtube.com/watch?v=QT4fRKguwO0">LOVE by Brown Eyed Girls</a><i>!</i>!
 <br>
 <a href="https://github.com/livingforest">livingforest</a> is Pony Town's <a href="https://www.youtube.com/watch?v=--b08pVb6Do">For the Best by Gregory & The Hawk</a><i>!</i>!
@@ -271,8 +273,6 @@ Any type of music is allowed, including OSTs, USTs, etc.! (Unless problematic mu
 <a href="https://github.com/star-employee">star-employee</a> -> This <a href="https://www.youtube.com/watch?v=4BIQvdIppyk">song</a> reminds me a lot of you (Patila - Missed the Stranger) - <a href="https://github.com/viimsey">viimsey</a>
 <br>
 <a href="https://github.com/poisonedRitual">poisonedRitual</a> -> i’d like to compliment poisonedRitual as <a href="https://www.youtube.com/watch?v=KCBHuavJ3EQ">They Will Bury Me A Woman by rainyholmes 🌧️</a> - <a href="https://github.com/spacebombed">spacebombed</a>
-<br>
-<a href="https://github.com/cupiidshot">cupiidshot</a> ->  i wabana compliment zaph with <a href="https://www.youtube.com/watch?v=kEVMjzBhkgI">Save the Future Lobby Theme by Devsisters</a> - <a href="https://github.com/star-employee">star-employee</a>
 <br>
 <a href="https://github.com/dr-vanta">dr-vanta</a> -> dr-vanta remindz me of the song <a href="https://www.youtube.com/watch?v=KWEsdF57hB4">Escapism. by RAYE</a> due 2 how much it relatez 2 him in a way Σ(°ロ°) - <a href="https://github.com/earl-grey-mp4">earl-grey-mp4</a>
 <br>
